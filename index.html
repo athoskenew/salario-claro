@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-kit="salario">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Calculadora de Salário Líquido CLT e 13º (INSS e IRRF) | Salário Claro</title>
+  <meta name="description" content="Calcule seu salário líquido CLT descontando INSS progressivo, IRRF (com desconto simplificado automático) e outros descontos, ou simule a 1ª e 2ª parcelas do 13º salário.">
+  <meta name="robots" content="index,follow">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:title" content="Calculadora de Salário Líquido e 13º Salário | Salário Claro">
+  <meta property="og:description" content="Veja quanto cai líquido na conta com INSS, IRRF, FGTS e simule as duas parcelas do 13º salário. Grátis e sem cadastro.">
+  <meta property="og:url" content="https://ferramentasonline.site/salario/">
+  <link rel="canonical" href="https://ferramentasonline.site/salario/">
+  <meta name="theme-color" media="(prefers-color-scheme: light)" content="#FFFFFF">
+  <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#2B2D30">
+  <meta name="generator" content="Kit Claro 2.0.0">
+  <link rel="icon" href="/salario/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="/fonts/space-grotesk.woff2" as="font" type="font/woff2" crossorigin>
+  <script>(function(){var d=document.documentElement,m;try{m=localStorage.getItem('ct-theme')||localStorage.getItem('porcento-theme')||localStorage.getItem('recibo-theme')}catch(e){}if(m!=='light'&&m!=='dark'){m=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';d.dataset.ctThemeMode='auto'}else d.dataset.ctThemeMode=m;d.dataset.ctTheme=m})()</script>
+  <link rel="stylesheet" href="/cetrel/tokens.css?v=2.0.0">
+  <link rel="stylesheet" href="/kit.css?v=2.0.0">
+  <link rel="stylesheet" href="/salario/app.css?v=2.0.0">
+  <script src="/cetrel/cetrel.js?v=2.0.0" defer></script>
+  <script src="/kit.js?v=2.0.0" defer></script>
+  <script src="/salario/visual.js?v=2.0.0" defer></script>
+  <script src="/salario/app.js?v=2.0.0" defer></script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "Salário Claro",
+    "url": "https://ferramentasonline.site/salario/",
+    "applicationCategory": "FinanceApplication",
+    "operatingSystem": "Web",
+    "inLanguage": "pt-BR",
+    "description": "Calculadora gratuita de salário líquido CLT e 13º salário com tabelas progressivas de INSS e IRRF e cálculo informativo de FGTS.",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "BRL" }
+  }
+  </script>
+</head>
+<body>
+<a class="skip" href="#conteudo">Ir para o conteúdo</a>
+<header class="top no-print"><div class="wrap">
+  <a class="brand" href="/salario/"><span class="mark" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="5.5" width="18" height="13" rx="3" fill="none" stroke="currentColor" stroke-width="2.1"/><circle cx="12" cy="12" r="3.1" fill="currentColor"/><circle cx="6.8" cy="12" r="1.2" fill="currentColor"/><circle cx="17.2" cy="12" r="1.2" fill="currentColor"/></svg></span><span>Salário Claro</span></a>
+  <nav aria-label="Navegação">
+    <a href="#guias">Guias</a>
+    <a href="/">Ferramentas</a>
+    <ct-theme-toggle></ct-theme-toggle>
+  </nav>
+</div></header>
+
+<main id="conteudo" class="wrap">
+  <div class="intro">
+    <h1>Calculadora de Salário Líquido e 13º Salário</h1>
+    <p>Calcule INSS progressivo, IRRF com desconto simplificado e o líquido real no holerite.</p>
+  </div>
+
+  <section class="bench" id="calculadora" aria-label="Calculadora de salário líquido">
+    <div class="bench-mode">
+      <ct-segmented id="modo" raised value="mensal" label="Modo de cálculo">
+        <option value="mensal">Salário mensal</option>
+        <option value="decimo">13º salário</option>
+      </ct-segmented>
+    </div>
+
+    <div class="split">
+      <form class="form" onsubmit="return false;" novalidate>
+        <div id="panel-mensal">
+          <div class="row2">
+            <ct-field id="s-bruto" label="Salário bruto (R$)" inputmode="decimal" autocomplete="off" placeholder="4500"></ct-field>
+            <ct-field id="s-dep" label="Dependentes (IRRF)" inputmode="numeric" autocomplete="off" placeholder="0" value="0"></ct-field>
+          </div>
+          <div style="margin-top:16px">
+            <ct-field id="s-outros" label="Outros descontos (VT, VR, plano — R$)" inputmode="decimal" autocomplete="off" placeholder="0"></ct-field>
+          </div>
+        </div>
+
+        <div id="panel-decimo" hidden>
+          <div class="row2">
+            <ct-field id="d-sal" label="Salário bruto (R$)" inputmode="decimal" autocomplete="off" placeholder="4500"></ct-field>
+            <ct-field id="d-meses" label="Meses trabalhados (1–12)" inputmode="numeric" autocomplete="off" placeholder="12" value="12"></ct-field>
+          </div>
+          <div style="margin-top:16px">
+            <ct-field id="d-dep" label="Dependentes (IRRF)" inputmode="numeric" autocomplete="off" placeholder="0" value="0"></ct-field>
+          </div>
+        </div>
+
+        <div class="actions">
+          <ct-button id="btn-ex" variant="primary" raised>Carregar exemplo</ct-button>
+          <ct-button id="btn-limpar" variant="ghost">Limpar</ct-button>
+        </div>
+      </form>
+
+      <div class="out" data-peek aria-live="polite">
+        <div id="fig" class="fig" aria-hidden="true"></div>
+        <p class="ans-big" id="res-main">—</p>
+        <p class="ans-sub" id="res-sub">Informe o salário bruto mensal para calcular o valor líquido.</p>
+        <div class="res-grid" id="res-grid"></div>
+        <p class="note">Simulação informativa com tabelas progressivas CLT de INSS e IRRF (comparando dedução legal e desconto simplificado). Não substitui o holerite oficial.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="guides" id="guias">
+    <h2>Guias práticos sobre salário líquido e descontos</h2>
+    <div class="glist">
+      <a class="gcard" href="/salario/como-calcular-salario-liquido-inss-e-irrf/">
+        <h3>Como calcular salário líquido descontando INSS e IRRF?</h3>
+        <p>Ordem dos descontos no holerite e tabela pronta de salário líquido para faixas de R$ 2.000 a R$ 10.000.</p>
+      </a>
+      <a class="gcard" href="/salario/tabela-inss-e-irrf-como-funciona-calculo-progressivo/">
+        <h3>Tabela INSS e IRRF: como funciona o cálculo progressivo por faixa?</h3>
+        <p>Por que estar na faixa de 14% do INSS ou 27,5% do IRRF não significa pagar esse percentual sobre o salário inteiro.</p>
+      </a>
+      <a class="gcard" href="/salario/como-calcular-decimo-terceiro-salario-primeira-e-segunda-parcela/">
+        <h3>Como calcular o 13º salário (1ª e 2ª parcelas) corretamente?</h3>
+        <p>Por que a 1ª parcela é 50% limpa e a 2ª concentra todo o INSS e IRRF, com prazos e regra de meses trabalhados.</p>
+      </a>
+      <a class="gcard" href="/salario/vale-transporte-fgts-e-outros-descontos-no-holerite/">
+        <h3>Vale-transporte, VR e plano de saúde: quais descontos podem vir no holerite?</h3>
+        <p>Limite legal de 6% do vale-transporte, regras de VR/VA, plano de saúde e o que nunca pode ser descontado.</p>
+      </a>
+    </div>
+  </section>
+</main>
+
+<footer class="bottom no-print"><div class="wrap">
+  <p><strong>Salário Claro</strong> · Parte do <a href="/">Kit Claro — Ferramentas Online</a>. Cálculos no navegador, sem cadastro.</p>
+  <p class="links"><a href="/ferias/">Férias Claras</a> · <a href="/hora/">Hora Clara</a> · <a href="/porcento/">Porcento</a> · <a href="/juros/">Juro Claro</a></p>
+</div></footer>
+</body>
+</html>
