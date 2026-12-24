@@ -3,13 +3,13 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>Calculadora de Salário Líquido CLT e 13º (INSS e IRRF) | Salário Claro</title>
-  <meta name="description" content="Calcule seu salário líquido CLT descontando INSS progressivo, IRRF (com desconto simplificado automático) e outros descontos, ou simule a 1ª e 2ª parcelas do 13º salário.">
+  <title>Calculadora de Salário Líquido CLT e 13º Salário</title>
+  <meta name="description" content="Estime o salário líquido com INSS, IRRF e outros descontos, ou simule o 13º. Confira as tabelas e compare o resultado ao holerite.">
   <meta name="robots" content="index,follow">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="pt_BR">
-  <meta property="og:title" content="Calculadora de Salário Líquido e 13º Salário | Salário Claro">
-  <meta property="og:description" content="Veja quanto cai líquido na conta com INSS, IRRF, FGTS e simule as duas parcelas do 13º salário. Grátis e sem cadastro.">
+  <meta property="og:title" content="Calculadora de Salário Líquido CLT e 13º Salário">
+  <meta property="og:description" content="Estime o salário líquido com INSS, IRRF e outros descontos, ou simule o 13º. Confira as tabelas e compare o resultado ao holerite.">
   <meta property="og:url" content="https://ferramentasonline.site/salario/">
   <link rel="canonical" href="https://ferramentasonline.site/salario/">
   <meta name="theme-color" media="(prefers-color-scheme: light)" content="#FFFFFF">
@@ -20,7 +20,7 @@
   <script>(function(){var d=document.documentElement,m;try{m=localStorage.getItem('ct-theme')||localStorage.getItem('porcento-theme')||localStorage.getItem('recibo-theme')}catch(e){}if(m!=='light'&&m!=='dark'){m=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';d.dataset.ctThemeMode='auto'}else d.dataset.ctThemeMode=m;d.dataset.ctTheme=m})()</script>
   <link rel="stylesheet" href="/cetrel/tokens.css?v=2.0.0">
   <link rel="stylesheet" href="/kit.css?v=2.0.0">
-  <link rel="stylesheet" href="/salario/app.css?v=2.0.0">
+  <link rel="stylesheet" href="/salario/app.css?v=2.0.1">
   <script src="/cetrel/cetrel.js?v=2.0.0" defer></script>
   <script src="/kit.js?v=2.0.0" defer></script>
   <script src="/salario/visual.js?v=2.0.0" defer></script>
@@ -45,6 +45,38 @@
   <meta property="og:image:alt" content="Salário Claro — simulador de salário líquido e 13º em ferramentasonline.site/salario/">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:image" content="https://ferramentasonline.site/salario/og-cover.png">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Quais valores entram no cálculo do salário líquido?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No modo mensal, informe salário bruto, número de dependentes e outros descontos. O app estima INSS e IRRF pelas tabelas configuradas e mostra o FGTS separadamente; não é um holerite oficial e não inclui verbas que não foram informadas."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Como funciona o cálculo do 13º nesta ferramenta?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No modo 13º, informe o salário bruto e a quantidade de meses considerada (de 1 a 12); a ferramenta estima total, parcelas e descontos. Remuneração variável, datas, afastamentos e outras particularidades podem mudar o cálculo devido."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "FGTS é descontado do salário líquido?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Não. Nesta simulação, o FGTS aparece separado como valor de referência da obrigação do empregador e não é subtraído do líquido. Confira o percentual e a regra aplicáveis ao seu vínculo."
+      }
+    }
+  ]
+}
+</script>
 </head>
 <body>
 <a class="skip" href="#conteudo">Ir para o conteúdo</a>
@@ -130,6 +162,14 @@
       </a>
     </div>
   </section>
+<section class="sec kc-faq no-print" id="faq" aria-labelledby="faq-t">
+  <h2 id="faq-t">Perguntas frequentes sobre salário líquido e 13º</h2>
+  <div class="kc-faq-list">
+    <details><summary>Quais valores entram no cálculo do salário líquido?</summary><p>No modo mensal, informe salário bruto, número de dependentes e outros descontos. O app estima INSS e IRRF pelas tabelas configuradas e mostra o FGTS separadamente; não é um holerite oficial e não inclui verbas que não foram informadas.</p></details>
+    <details><summary>Como funciona o cálculo do 13º nesta ferramenta?</summary><p>No modo 13º, informe o salário bruto e a quantidade de meses considerada (de 1 a 12); a ferramenta estima total, parcelas e descontos. Remuneração variável, datas, afastamentos e outras particularidades podem mudar o cálculo devido.</p></details>
+    <details><summary>FGTS é descontado do salário líquido?</summary><p>Não. Nesta simulação, o FGTS aparece separado como valor de referência da obrigação do empregador e não é subtraído do líquido. Confira o percentual e a regra aplicáveis ao seu vínculo.</p></details>
+  </div>
+</section>
 </main>
 
 <footer class="bottom no-print"><div class="wrap">
